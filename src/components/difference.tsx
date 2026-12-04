@@ -18,10 +18,10 @@ import Image from "next/image";
 
 export default function Difference() {
   return (
-    <div className="min-h-[calc(100svh-4rem)] px-10 items-center flex flex-col gap-3 py-3 h-full">
+    <div className="min-h-[calc(100svh-4rem)] px-10 items-center flex flex-col gap-3  h-full">
       <div className="flex gap-4 justify-center items-center w-full h-auto">
         <div className="flex gap-4 flex-col">
-          <h1 className="text-5xl font-serif leading-[1.3] tracking-wider font-bold w-auto text-[#F5F1ED] ">
+          <h1 className="text-6xl font-serif leading-[1.3] tracking-wider font-bold w-auto text-[#F5F1ED] ">
             Support, Healing, and{" "}
             <span className="text-[#D58D99] ">Resources.</span>
           </h1>
@@ -33,23 +33,24 @@ export default function Difference() {
             for both children and parents
           </p>
         </div>
-        <div className="flex gap-4">
+        <div className="flex gap-4 items-center justify-center w-1/2">
           <Image
             src="/Action.png"
             alt="Action"
-            width={500}
-            height={500}
-            className="h-auto w-full mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent),linear-gradient(to_bottom,transparent,black_15%,black_85%,transparent)]
+            width={700}
+            height={700}
+            sizes="(min-width: 960px) 50vw, 100vw"
+            className="w-full h-auto mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent),linear-gradient(to_bottom,transparent,black_15%,black_85%,transparent)]
         mask-intersect"
           />
         </div>
       </div>
-      <div className="grid grid-cols-2 gap-4 w-full h-auto items-center justify-center">
-        <div className="flex flex-col gap-4 items-start justify-start border rounded-xl border-[#A1A1AA] py-6 px-8">
+      <div className="grid grid-cols-2 gap-4 w-full h-1/2 items-center justify-center">
+        <div className="flex flex-col gap-4 items-start justify-start border rounded-xl border-[#A1A1AA] py-4 px-6">
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <Baby strokeWidth={1} className="text-[#D58D99] w-20 h-20" />
+            <Baby strokeWidth={1} className="text-[#D58D99] w-15 h-15" />
             <div className="flex flex-col items-start justify-start border-l border-[#A1A1AA] h-full pl-7">
-              <h2 className="text-2xl font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
+              <h2 className="text-xl font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
                 For Children
               </h2>
               <p className="text-lg leading-relaxed text-[#A1A1AA]">
@@ -59,7 +60,7 @@ export default function Difference() {
             </div>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <Leaf
                 size={28}
                 strokeWidth={1}
@@ -87,7 +88,7 @@ export default function Difference() {
             </a>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <Heart
                 size={28}
                 strokeWidth={1}
@@ -116,7 +117,7 @@ export default function Difference() {
             </a>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <BookOpenText
                 size={28}
                 strokeWidth={1}
@@ -146,11 +147,11 @@ export default function Difference() {
           </span>
         </div>
 
-        <div className="flex flex-col gap-4 items-start justify-start border rounded-xl border-[#A1A1AA] py-6 px-8">
+        <div className="flex flex-col gap-4 items-start justify-start border rounded-xl border-[#A1A1AA] py-4 px-6">
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <Users strokeWidth={1} className="text-[#D58D99] w-20 h-20" />
+            <Users strokeWidth={1} className="text-[#D58D99] w-15 h-15" />
             <div className="flex flex-col items-start justify-start border-l border-[#A1A1AA] h-full pl-7">
-              <h2 className="text-2xl font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
+              <h2 className="text-xl font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
                 For Parents
               </h2>
               <p className="text-lg leading-relaxed text-[#A1A1AA]">
@@ -160,9 +161,9 @@ export default function Difference() {
             </div>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <ClipboardList
-                size={28}
+                size={20}
                 strokeWidth={1}
                 className="text-[#D58D99] w-10 h-10"
               />
@@ -188,7 +189,7 @@ export default function Difference() {
             </a>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <House
                 size={28}
                 strokeWidth={1}
@@ -217,7 +218,7 @@ export default function Difference() {
             </a>
           </span>
           <span className="flex items-center justify-start gap-7 w-full h-auto">
-            <div className="flex rounded-full bg-[#D58D99]/20 p-2">
+            <div className="flex rounded-full bg-[#D58D99]/20 p-2 w-12 h-12 items-center justify-center">
               <NotebookText
                 size={28}
                 strokeWidth={1}
