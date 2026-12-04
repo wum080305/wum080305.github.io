@@ -20,13 +20,11 @@ export default function Evidence() {
           </TextAnimate>{" "}
           <span className="w-auto h-auto flex">
             {" "}
-            <Highlighter action="highlight" color="#D58D99">
+            <Highlighter action="highlight" color="#D58D99" isView={true}>
               Reveals
             </Highlighter>
           </span>
-          <p
-            className="text-xl leading-relaxed text-[#A1A1AA] max-w-lg"
-          >
+          <p className="text-xl leading-relaxed text-[#A1A1AA] max-w-lg">
             A growing body of research shows that parental infidelity can have
             measurable and lasting effects on children's emotional well-being,
             relationships, and future development.
@@ -54,7 +52,9 @@ export default function Evidence() {
             />
           </span>
           <span className="flex flex-col items-start justify-center gap-2 px-6 border-l border-[#A1A1AA]">
-            <TypingAnimation className="text-3xl leading-relaxed text-white">Mental Health</TypingAnimation>
+            <TypingAnimation className="text-3xl leading-relaxed text-white">
+              Mental Health
+            </TypingAnimation>
             <p className="text-lg leading-relaxed text-[#A1A1AA] max-w-lg">
               Children of parental infidelity are more likely to experience
               anxiety and depression symptoms.
@@ -88,7 +88,9 @@ export default function Evidence() {
             />
           </span>
           <span className="flex flex-col items-start justify-center gap-2 px-6 border-l border-[#A1A1AA]">
-            <TypingAnimation className="text-3xl leading-relaxed text-white">Social Impact</TypingAnimation>
+            <TypingAnimation className="text-3xl leading-relaxed text-white">
+              Social Impact
+            </TypingAnimation>
             <p className="text-lg leading-relaxed text-[#A1A1AA] max-w-lg">
               Children of parental infidelity are more likely to experience
               trust issues and relationship instability.
