@@ -4,13 +4,13 @@ import { NumberTicker } from "@/components/ui/number-ticker";
 
 export default function Effect() {
   return (
-    <div className="min-h-[calc(100svh-4rem)] px-6 md:px-12 lg:px-20 items-center flex flex-col gap-12 py-12 h-full">
+    <div className="min-h-[calc(100svh-4rem)] px-6 md:px-12 lg:px-20 items-center flex flex-col gap-20 py-12 h-full">
       <div className="flex gap-4 justify-center items-center w-full h-auto">
-        <div className="flex flex-col gap-4 w-full lg:w-1/2">
+        <div className="flex flex-col gap-4 w-full lg:w-2/3">
           <h1 className="text-5xl lg:text-7xl font-serif leading-[1.3] tracking-wider text-[#F5F1ED] font-bold">
-            The impacts goes
+            The Impacts Go
             <p className="text-5xl lg:text-7xl leading-[1.3] italic tracking-wider text-[#D58D99] font-bold">
-              beyond Childhood.
+              Beyond Childhood.
             </p>
           </h1>
           <p className="text-xl leading-relaxed text-[#A1A1AA] max-w-lg">
@@ -32,7 +32,7 @@ export default function Effect() {
         </div>
       </div>
 
-      <div className="flex gap-4 justify-center items-center w-full h-auto">
+      <div className="flex gap-4 justify-center items-center w-full h-auto mt-7">
         <div className="flex flex-col items-start justify-start gap-4 w-auto border rounded-xl border-[#A1A1AA] p-4">
           <span className="w-full h-auto p-2 flex flex-row items-center px-5 ">
             <HeartOff

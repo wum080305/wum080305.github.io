@@ -74,7 +74,7 @@ export default function Difference() {
             >
               <span className="flex flex-col items-start justify-start ">
                 <h3 className="text-xl font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
-                  Team Counseling
+                  Teen Counseling
                 </h3>
                 <p className="text-lg leading-relaxed text-[#A1A1AA]">
                   Online therapy for teens (age 13-17) with licensed counselors.

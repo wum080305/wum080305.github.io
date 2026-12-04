@@ -8,17 +8,28 @@ export default function Issue() {
     <div className="relative min-h-[calc(100svh-4rem)] px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-2 items-center gap-12 pb-30">
       <div className="flex flex-col gap-4">
         <h1 className="text-7xl font-serif leading-tight tracking-wider text-[#F5F1ED] font-bold">
-          <HyperText as="span" className="text-7xl" startOnView>
+          <HyperText
+            as="span"
+            className="text-7xl"
+            startOnView
+            animateOnHover={false}
+          >
             Who Gets
           </HyperText>{" "}
           <HyperText
             as="span"
             startOnView
+            animateOnHover={false}
             className="text-[#D58D99] text-7xl italic "
           >
             Left Out
           </HyperText>{" "}
-          <HyperText as="span" startOnView className="text-7xl">
+          <HyperText
+            as="span"
+            startOnView
+            animateOnHover={false}
+            className="text-7xl"
+          >
             of The Conversation?
           </HyperText>
         </h1>
@@ -28,6 +39,7 @@ export default function Issue() {
           className="text-lg leading-relaxed
                         text-[#A1A1AA] font-serif max-w-lg"
           startOnView
+          animateOnHover={false}
         >
           Discussions about infidelity often focus on the couple and their
           relationship, overlooking the people who may be hurt the most — the
