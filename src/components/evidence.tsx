@@ -12,10 +12,10 @@ import { Highlighter } from "@/components/ui/highlighter";
 
 export default function Evidence() {
   return (
-    <div className="min-h-[calc(100svh-4rem)] px-6 md:px-12 lg:px-20 items-center flex flex-col gap-6 py-12 h-full">
+    <div className="max-h-dvh px-10 items-center flex flex-col gap-6 py-12 h-full">
       <div className="flex gap-4 justify-center items-center w-full h-auto">
-        <div className="flex flex-col gap-4 w-full lg:w-3/4 text-7xl">
-          <TextAnimate className="text-7xl font-serif leading-[1.3] tracking-wider text-[#F5F1ED] font-bold">
+        <div className="flex flex-col gap-4 w-3/4 text-6xl">
+          <TextAnimate className="text-6xl font-serif leading-[1.3] tracking-wider text-[#F5F1ED] font-bold">
             What the Research
           </TextAnimate>{" "}
           <span className="w-auto h-auto flex">
@@ -42,7 +42,7 @@ export default function Evidence() {
           />
         </div>
       </div>
-      <div className="flex w-full h-auto items-center justify-center gap-6 ">
+      <div className="flex w-full h-auto items-center justify-center gap-4">
         <div className="flex items-center justify-start gap-4 w-1/3 border rounded-xl border-[#A1A1AA] p-6">
           <span className="flex p-4">
             <Brain
@@ -55,7 +55,7 @@ export default function Evidence() {
             <TypingAnimation className="text-3xl leading-relaxed text-white">
               Mental Health
             </TypingAnimation>
-            <p className="text-lg leading-relaxed text-[#A1A1AA] max-w-lg">
+            <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
               Children of parental infidelity are more likely to experience
               anxiety and depression symptoms.
             </p>
@@ -73,7 +73,7 @@ export default function Evidence() {
             <TypingAnimation className="text-3xl leading-relaxed text-white">
               Academic Impact
             </TypingAnimation>
-            <p className="text-lg leading-relaxed text-[#A1A1AA] max-w-lg">
+            <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
               Studies shows a correlation between family infidelity and lower
               academic performance.
             </p>
@@ -91,15 +91,15 @@ export default function Evidence() {
             <TypingAnimation className="text-3xl leading-relaxed text-white">
               Social Impact
             </TypingAnimation>
-            <p className="text-lg leading-relaxed text-[#A1A1AA] max-w-lg">
+            <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
               Children of parental infidelity are more likely to experience
               trust issues and relationship instability.
             </p>
           </span>
         </div>
       </div>
-      <div className="flex flex-col w-full gap-4 p-4 border-t border-[#A1A1AA]">
-        <p className="text-4xl text-white font-bold items-start justify-start w-full">
+      <div className="flex flex-col w-full gap-2 p-4 border-t border-[#A1A1AA]">
+        <p className="text-3xl text-white font-bold items-start justify-start w-full">
           Key Studies
         </p>
         <div className="flex gap-6 w-full h-auto items-center justify-between ml-10">
