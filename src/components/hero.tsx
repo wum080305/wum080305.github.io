@@ -9,12 +9,12 @@ export default function Hero() {
       <div className="flex flex-col gap-4">
         <TextAnimate
           as="p"
-          className="text-[#D58D99] font-semibold text-lg tracking-widest uppercase"
+          className="text-[#D58D99] font-semibold text-lg tracking-widest"
         >
           Parental Infidelity
         </TextAnimate>
-        <h1 className="text-5xl lg:text-7xl font-serif leading-[1.3] tracking-wider text-[#F5F1ED] font-bold">
-          <TextAnimate as="span" className="text-[#D58D99]">
+        <h1 className="text-6xl font-serif leading-[1.3] items-start tracking-wider text-[#F5F1ED] font-bold">
+          <TextAnimate as="span">
             A Broken Trust Affects More Than
           </TextAnimate>{" "}
           <TextAnimate as="span" className="italic text-[#D58D99]">
@@ -27,8 +27,8 @@ export default function Hero() {
           className="text-lg leading-relaxed
                         text-[#A1A1AA] max-w-lg"
         >
-          When infidelity enters a family, the emotional consequences often
-          extend to the children — and their impact can last for years.
+          Explore the impacts of parental infidelity on children and discover help resources
+          for both the parents and the children. 
         </TextAnimate>
         <div className="flex items-center justify-start mt-2">
           <a
@@ -40,7 +40,6 @@ export default function Hero() {
               Explore the Issue ↓
             </TextAnimate>
           </a>
-
         </div>
       </div>
       <div className="w-full">

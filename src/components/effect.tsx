@@ -4,7 +4,7 @@ import { NumberTicker } from "@/components/ui/number-ticker";
 
 export default function Effect() {
   return (
-    <div className="max-h-dvh px-10 items-center flex flex-col gap-15 py-12 h-full">
+    <div className="min-h-dvh px-10 items-center flex flex-col gap-15 py-12 h-full">
       <div className="flex gap-4 justify-center items-center w-full h-auto">
         <div className="flex flex-col gap-4 w-full lg:w-2/3">
           <h1 className="text-6xl font-serif leading-[1.3] tracking-wider text-[#F5F1ED] font-bold">
@@ -55,8 +55,8 @@ export default function Effect() {
           </span>
           <span>
             <p className="text-xl leading-relaxed text-[#A1A1AA] max-w-lg px-5">
-              reported that parental infidelity influenced their attitude
-              towards love.
+              reported that parental infidelity negatively influenced their
+              attitude towards love.
             </p>
           </span>
         </div>
@@ -116,11 +116,17 @@ export default function Effect() {
           </span>
         </div>
       </div>
-      <p className="text-lg text-[#A1A1AA] mt-5 flex items-start justify-start w-full">
-        Source: Negash, Sesen, and Martha L. Morgan. “A Family Affair: Examining
-        the Impact of Parental Infidelity on Children Using a Structural Family
-        Therapy Framework.”
-      </p>
+      <a
+        href="https://www.researchgate.net/publication/284068213_A_Family_Affair_Examining_the_Impact_of_Parental_Infidelity_on_Children_Using_a_Structural_Family_Therapy_Framework"
+        className="mt-5 flex items-start justify-start w-full"
+        target="_blank"
+      >
+        <p className="text-lg text-[#A1A1AA] mt-5 flex items-start justify-start underline underline-offset-5 p-2 w-full">
+          Source: Negash, Sesen, and Martha L. Morgan. “A Family Affair:
+          Examining the Impact of Parental Infidelity on Children Using a
+          Structural Family Therapy Framework.”
+        </p>
+      </a>
     </div>
   );
 }

@@ -175,7 +175,7 @@ export function HyperText({
           <motion.span
             key={index}
           >
-            {letter.toUpperCase()}
+            {letter}
           </motion.span>
         ))}
       </AnimatePresence>

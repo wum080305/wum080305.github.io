@@ -10,7 +10,7 @@ export default function Issue() {
         <h1 className="text-5xl font-serif leading-tight tracking-wider text-[#F5F1ED] font-bold">
           <HyperText
             as="span"
-            className="text-6xl"
+            className="text-6xl "
             startOnView
             animateOnHover={false}
           >
@@ -30,7 +30,7 @@ export default function Issue() {
             animateOnHover={false}
             className="text-6xl"
           >
-            of The Conversation?
+            of the Conversation?
           </HyperText>
         </h1>
 

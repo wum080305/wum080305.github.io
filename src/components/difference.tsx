@@ -18,9 +18,9 @@ import Image from "next/image";
 
 export default function Difference() {
   return (
-    <div className="max-h-dvh p-10 items-center w-full flex flex-col gap-2 h-full">
-      <div className="flex gap-4 justify-center items-center w-full h-auto">
-        <div className="flex gap-4 flex-col">
+    <div className="min-h-dvh px-10 py-12 items-center w-full flex flex-col gap-2 h-full">
+      <div className="flex gap-2 justify-center items-center w-full h-auto">
+        <div className="flex gap-2 flex-col">
           <h1 className="text-6xl font-serif leading-[1.3] tracking-wider font-bold w-auto text-[#F5F1ED] ">
             Support, Healing, and{" "}
             <span className="text-[#D58D99] ">Resources.</span>
@@ -45,7 +45,7 @@ export default function Difference() {
         </div>
       </div>
       <div className="grid grid-cols-2 gap-4 w-full h-1/2 items-center justify-center">
-        <div className="flex flex-col gap-2 items-start justify-start border rounded-xl border-[#A1A1AA] py-4 px-6">
+        <div className="flex flex-col gap-2 items-start justify-start border rounded-xl border-[#A1A1AA] py-2 px-4">
           <span className="flex items-center justify-start gap-7 w-full h-auto">
             <Baby strokeWidth={1} className="text-[#D58D99] w-15 h-15" />
             <div className="flex flex-col items-start justify-start border-l border-[#A1A1AA] h-full pl-7">
@@ -146,7 +146,7 @@ export default function Difference() {
           </span>
         </div>
 
-        <div className="flex flex-col gap-2 items-start justify-start border rounded-xl border-[#A1A1AA] py-4 px-6">
+        <div className="flex flex-col gap-2 items-start justify-start border rounded-xl border-[#A1A1AA] py-2 px-4">
           <span className="flex items-center justify-start gap-7 w-full h-auto">
             <Users strokeWidth={1} className="text-[#D58D99] w-15 h-15" />
             <div className="flex flex-col items-start justify-start border-l border-[#A1A1AA] h-full pl-7">
@@ -248,17 +248,17 @@ export default function Difference() {
         </div>
       </div>
 
-      <div className="flex flex-col w-full h-full p-2 mt-4 border-t border-[#A1A1AA] gap-2">
+      <div className="flex flex-col w-full h-full p-2 mt-4 border-t border-[#A1A1AA] gap-3">
         <h1 className="w-full h-auto items-start justify-start text-3xl font-bold">
           Coping Resources
         </h1>
-        <div className="flex flex-row gap-4 w-full h-auto items-start justify-start">
+        <div className="flex flex-row gap-2 w-full h-auto items-start justify-start">
           <a
             target="_blank"
             href="https://positivepsychology.com/coping-skills-worksheets/"
             className="flex w-1/4 h-full border border-[#A1A1AA] rounded-xl cursor-pointer items-start relative justify-start gap-2 p-1"
           >
-            <div className="relative aspect-5/6 w-32 shrink-0 overflow-hidden rounded-xl">
+            <div className="relative aspect-5/6 w-25 shrink-0 overflow-hidden rounded-xl">
               <Image
                 src="/Sunset.png"
                 alt="sunset"
@@ -274,10 +274,10 @@ export default function Difference() {
                 className="text-[#D58D99]"
               />
               <h2 className="text-lg font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
-                Coping Exercises
+                Coping Exercise
               </h2>
               <p className="text-md leading-tight text-[#A1A1AA]">
-                Breathing, mindfulness, and stress-relief activities.
+                Breathing and stress-relief activities.
               </p>
               <ArrowRight
                 size={28}
@@ -291,7 +291,7 @@ export default function Difference() {
             href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health"
             className="flex w-1/4 h-full border border-[#A1A1AA] rounded-xl cursor-pointer items-start relative justify-start gap-2 p-1"
           >
-            <div className="relative aspect-5/6 w-32 shrink-0 overflow-hidden rounded-xl">
+            <div className="relative aspect-5/6 w-25 shrink-0 overflow-hidden rounded-xl">
               <Image
                 src="/Rock.png"
                 alt="rock"
@@ -306,7 +306,7 @@ export default function Difference() {
                 Self-Care Guide
               </h2>
               <p className="text-md leading-tight text-[#A1A1AA]">
-                Simple daily habits to support your emotional well-being.
+                Simple habits for emotional well-being.
               </p>
               <ArrowRight
                 size={25}
@@ -320,7 +320,7 @@ export default function Difference() {
             href="https://www.decideyourlegacy.com/blog/100-journaling-prompts-for-reflection-insight"
             className="flex w-1/4 h-full border border-[#A1A1AA] rounded-xl cursor-pointer items-start relative justify-start gap-2 p-1"
           >
-            <div className="relative aspect-5/6 w-32 shrink-0 overflow-hidden rounded-xl">
+            <div className="relative aspect-5/6 w-25 shrink-0 overflow-hidden rounded-xl">
               <Image
                 src="/BookPen.png"
                 alt="BookPen"
@@ -332,10 +332,10 @@ export default function Difference() {
             <div className="flex flex-col items-start justify-center gap-1 p-2">
               <BookOpen size={25} strokeWidth={2} className="text-[#D58D99]" />
               <h2 className="text-lg font-serif leading-[1.3] tracking-wider font-bold text-[#F5F1ED]">
-                Journaling Prompts
+                Journal Prompts
               </h2>
               <p className="text-md leading-tight text-[#A1A1AA]">
-                Reflective questions to process your feelings safely.
+                Reflective questions to process your feelings.
               </p>
               <ArrowRight
                 size={25}
@@ -349,7 +349,7 @@ export default function Difference() {
             href="https://www.buzzfeed.com/chantelleadanna/people-are-sharing-how-their-parents-affair-affected-them"
             className="flex w-1/4 h-full border border-[#A1A1AA] rounded-xl cursor-pointer items-start relative justify-start gap-2 p-1"
           >
-            <div className="relative aspect-5/6 w-32 shrink-0 overflow-hidden rounded-xl">
+            <div className="relative aspect-5/6 w-25 shrink-0 overflow-hidden rounded-xl">
               <Image
                 src="/Mountain.png"
                 alt="mountain"
@@ -364,7 +364,7 @@ export default function Difference() {
                 You Are Not Alone
               </h2>
               <p className="text-md leading-tight text-[#A1A1AA]">
-                Stories & tips from others with similar experiences.
+                Stories & tips from others.
               </p>
               <ArrowRight
                 size={25}

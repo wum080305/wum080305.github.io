@@ -52,7 +52,7 @@ export default function Evidence() {
             />
           </span>
           <span className="flex flex-col items-start justify-center gap-2 px-6 border-l border-[#A1A1AA]">
-            <TypingAnimation className="text-3xl leading-relaxed text-white">
+            <TypingAnimation className="text-2xl leading-relaxed text-white font-bold">
               Mental Health
             </TypingAnimation>
             <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
@@ -70,7 +70,7 @@ export default function Evidence() {
             />
           </span>
           <span className="flex flex-col items-start justify-center gap-2 px-6 border-l border-[#A1A1AA]">
-            <TypingAnimation className="text-3xl leading-relaxed text-white">
+            <TypingAnimation className="text-2xl leading-relaxed text-white font-bold">
               Academic Impact
             </TypingAnimation>
             <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
@@ -88,7 +88,7 @@ export default function Evidence() {
             />
           </span>
           <span className="flex flex-col items-start justify-center gap-2 px-6 border-l border-[#A1A1AA]">
-            <TypingAnimation className="text-3xl leading-relaxed text-white">
+            <TypingAnimation className="text-2xl leading-relaxed text-white font-bold">
               Social Impact
             </TypingAnimation>
             <p className="text-md leading-relaxed text-[#A1A1AA] max-w-lg">
@@ -98,7 +98,7 @@ export default function Evidence() {
           </span>
         </div>
       </div>
-      <div className="flex flex-col w-full gap-2 p-4 border-t border-[#A1A1AA]">
+      <div className="flex flex-col w-full gap-2 p-2 border-t border-[#A1A1AA]">
         <p className="text-3xl text-white font-bold items-start justify-start w-full">
           Key Studies
         </p>
